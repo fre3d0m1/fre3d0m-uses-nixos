@@ -2,7 +2,7 @@
 {
   stylix = {
     image = ../../wallpapers/frieren.png;
-    enable = true;
+    enable = false;
     polarity = "dark";
 
     cursor = {

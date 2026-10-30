@@ -7,9 +7,6 @@
     # IRC
     weechat.enable = true;
 
-    #College
-    onedrive.enable = true;
-
     upower.enable = true;
 
     flatpak.enable = true;
@@ -37,7 +34,7 @@
     xserver.xkb = {
       layout = "us,jp,ca";
       # Note that the trailing comma is required: https://github.com/NixOS/nixpkgs/issues/359830
-      variant = "";
+      variant = ",,fr";
       options = "grp:win_space_toggle";
     };
 

@@ -2,24 +2,19 @@
 {
   imports = [
     ./gtk.nix
-    ./swaylock
-    ./sway.nix
     ./python.nix
     ./alacritty.nix
     ./bash.nix
     ./bat.nix
     ./btop.nix
     ./git.nix
-    ./godot.nix
     ./heroic.nix
     ./librewolf.nix
     ./neovim/neovim.nix
     ./pcmanfm.nix
     ./rofi/rofi.nix
-    ./swaync
     ./telegram.nix
     ./tree.nix
-    ./waybar
     ./kitty/kitty.nix
     ./utilities.nix
     ./nemo.nix

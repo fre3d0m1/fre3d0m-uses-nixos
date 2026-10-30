@@ -25,12 +25,12 @@
     };
   };
 
-  stylix.targets.librewolf = {
-    enable = true;
-    profileNames = [ "default" ];
-
-    colorTheme.enable = true;
-  };
+  # stylix.targets.librewolf = {
+  #   enable = true;
+  #   profileNames = [ "default" ];
+  #
+  #   colorTheme.enable = true;
+  # };
 
   xdg.desktopEntries.librewolf = {
     name = "LibreWolf";

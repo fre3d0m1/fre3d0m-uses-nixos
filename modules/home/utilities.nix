@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    sgdboop
     jetbrains.idea
     jetbrains.webstorm
     unzip

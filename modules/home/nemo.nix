@@ -1,13 +1,13 @@
 { pkgs, ... }:
 {
-    home.packages = with pkgs; [
-        nemo
-    ];
+  home.packages = with pkgs; [
+    nemo
+  ];
 
-    xdg.mimeApps = {
-      enable = true;
-      defaultApplications = {
-        "inode/directory" = "nemo.desktop";
-      };
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications = {
+      "inode/directory" = "dolphin.desktop";
     };
+  };
 }

@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-    home.packages = with pkgs; [
-        ffmpeg-full
-    ];
+  home.packages = with pkgs; [
+    # ffmpeg-full
+  ];
 }

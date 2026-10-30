@@ -1,14 +1,14 @@
 { ... }:
 {
   imports = [
+    ./warp.nix
     ./stylix.nix
-    ./sway.nix
     ./bluetooth.nix
     ./bootloader.nix
     ./fonts.nix
+    ./nvidia.nix
     ./hardware.nix
     ./network.nix
-    ./nvidia.nix
     ./pipewire.nix
     ./services.nix
     ./steam.nix

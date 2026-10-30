@@ -6,6 +6,7 @@
       btw = "echo i use nixos btw";
       nrs = "sudo nixos-rebuild switch";
       nfis = "sudo nixos-rebuild switch --flake .#desktop-fast";
+      nfgb = "sudo nixos-rebuild switch --flake .#desktop";
       nfvm = "sudo nixos-rebuild switch --flake .#vm";
     };
 

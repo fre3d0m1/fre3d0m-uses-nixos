@@ -13,10 +13,11 @@
   };
 
   environment.sessionVariables = {
+
+    SGDBOOP_DEBUG = "1";
     WLR_RENDERER = "vulkan";
 
     NIXOS_OZONE_WL = "1";
-    SWAY_UNSUPPORTED_GPU = "1";
 
     LIBVA_DRIVER_NAME = "nvidia";
     XDG_SESSION_TYPE = "wayland";
@@ -28,5 +29,9 @@
 
     XCURSOR_THEME = "catppuccin-mocha-dark-cursors";
     XCURSOR_SIZE = "24";
+
+    GTK_IM_MODULE = "wayland";
+    QT_IM_MODULE = "fcitx";
+    XMODIFIERS = "@im=fcitx";
   };
 }

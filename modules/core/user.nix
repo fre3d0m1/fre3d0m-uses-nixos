@@ -22,21 +22,14 @@
     ];
   };
 
+  services.greetd.enable = false;
+
   services.displayManager.sddm = {
-    enable = false;
+    enable = true;
     wayland.enable = true;
   };
 
-  services.greetd = {
-    enable = true;
-    settings = {
-      default_session = {
-        command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd sway";
-        user = "fre3d0m";
-      };
-    };
-  };
-
-  services.desktopManager.plasma6.enable = false;
+  services.desktopManager.plasma6.enable = true;
+  programs.sway.enable = true;
 
 }

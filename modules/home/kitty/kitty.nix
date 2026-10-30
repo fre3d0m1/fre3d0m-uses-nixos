@@ -1,6 +1,6 @@
 { ... }:
 {
-  stylix.targets.kitty.enable = false;
+  # stylix.targets.kitty.enable = false;
 
   programs.kitty = {
     enable = true;

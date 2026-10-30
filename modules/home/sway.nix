@@ -13,6 +13,13 @@
         };
       };
 
+      input = {
+        "type:keyboard" = {
+          xkb_layout = "ca";
+          xkb_variant = "fr"; # Use "multix" if you use Canadian Multilingual Standard (CSA)
+        };
+      };
+
       modifier = "Mod4";
       terminal = "kitty";
       keybindings = {
