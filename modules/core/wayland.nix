@@ -6,10 +6,8 @@
     enable = true;
 
     config = {
-      common.default = [ "gtk" ];
+      common.default = [ "kde" ];
     };
-
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
   };
 
   environment.sessionVariables = {

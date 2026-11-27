@@ -1,7 +1,6 @@
 { ... }:
 {
   imports = [
-    ./warp.nix
     ./stylix.nix
     ./bluetooth.nix
     ./bootloader.nix

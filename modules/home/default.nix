@@ -1,6 +1,8 @@
 { ... }:
 {
   imports = [
+    ./virtualisation.nix
+    ./ollama.nix
     ./gtk.nix
     ./python.nix
     ./alacritty.nix
@@ -10,8 +12,8 @@
     ./git.nix
     ./heroic.nix
     ./librewolf.nix
-    ./neovim/neovim.nix
     ./pcmanfm.nix
+    ./neovim/neovim.nix
     ./rofi/rofi.nix
     ./telegram.nix
     ./tree.nix

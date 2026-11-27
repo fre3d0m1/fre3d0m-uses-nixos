@@ -1,6 +1,11 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    osu-lazer-bin
+    easyeffects
+    affine
+    protontricks
+    p7zip
     sgdboop
     jetbrains.idea
     jetbrains.webstorm
